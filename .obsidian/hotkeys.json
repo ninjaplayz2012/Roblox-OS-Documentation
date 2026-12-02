@@ -1,0 +1,10 @@
+{
+  "easy-codeblock:change-code-block-language": [
+    {
+      "modifiers": [
+        "Shift"
+      ],
+      "key": "`"
+    }
+  ]
+}

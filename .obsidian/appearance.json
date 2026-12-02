@@ -1,0 +1,7 @@
+{
+  "cssTheme": "Catppuccin",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "Stellar"
+  ]
+}
