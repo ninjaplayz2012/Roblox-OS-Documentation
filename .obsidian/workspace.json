@@ -11,10 +11,14 @@
             "id": "bd95d286a41f036b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Languages/Stellar/Bytecode & Machine Code.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Bytecode & Machine Code"
             }
           }
         ]
@@ -205,10 +209,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d93ef972badf9410",
+  "active": "bd95d286a41f036b",
   "lastOpenFiles": [
-    "Languages/Stellar/Bytecode & Machine Code.md",
     "Languages/Stellar/Basics.md",
+    "Languages/Stellar/Bytecode & Machine Code.md",
     "Images/Language Icons/Stellar Logo.png",
     "Images/Language Icons/Stellar Icon.png",
     "Images/Language Icons/STASM Logo.png",
