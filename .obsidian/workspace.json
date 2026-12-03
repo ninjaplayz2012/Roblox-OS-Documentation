@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Languages/Stellar/Bytecode & Machine Code.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bytecode & Machine Code"
+              "title": "README"
             }
           }
         ]
@@ -209,10 +209,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bd95d286a41f036b",
+  "active": "be295cb98746eeaa",
   "lastOpenFiles": [
-    "Languages/Stellar/Basics.md",
+    "LICENSE.md",
     "Languages/Stellar/Bytecode & Machine Code.md",
+    "README.md",
+    "LICENSE",
+    "Languages/Stellar/Basics.md",
     "Images/Language Icons/Stellar Logo.png",
     "Images/Language Icons/Stellar Icon.png",
     "Images/Language Icons/STASM Logo.png",
@@ -230,7 +233,6 @@
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Views/kanban-default.base",
-    "TaskNotes/Views/mini-calendar-default.base",
     "TaskNotes/Start Here.md",
     "Welcome.md"
   ]
