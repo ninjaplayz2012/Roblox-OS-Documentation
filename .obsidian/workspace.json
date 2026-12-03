@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "LICENSE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "LICENSE"
             }
           }
         ]
@@ -209,11 +209,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "be295cb98746eeaa",
+  "active": "bd95d286a41f036b",
   "lastOpenFiles": [
+    "README.md",
     "LICENSE.md",
     "Languages/Stellar/Bytecode & Machine Code.md",
-    "README.md",
     "LICENSE",
     "Languages/Stellar/Basics.md",
     "Images/Language Icons/Stellar Logo.png",
